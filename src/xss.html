@@ -1,0 +1,11 @@
+<!doctype html>
+<html>
+  <body>
+    <div id="out"></div>
+    <script>
+      // Intentionally unsafe example for triggering warnings.
+      const params = new URLSearchParams(location.search);
+      document.getElementById('out').innerHTML = params.get('q');
+    </script>
+  </body>
+</html>
